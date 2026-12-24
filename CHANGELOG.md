@@ -1,3 +1,24 @@
+# [5.9.0-beta.1](https://github.com/chadbyte/clay/compare/v5.8.1-beta.2...v5.9.0-beta.1) (2026-12-22)
+
+
+### Features
+
+* **questions:** apply YOLO recommendations after 15 seconds ([#712](https://github.com/chadbyte/clay/issues/712)) ([4988063](https://github.com/chadbyte/clay/commit/49880636cf280e4e06e0954ca278afbbe9bbb7ce))
+
+## [5.8.1-beta.2](https://github.com/chadbyte/clay/compare/v5.8.1-beta.1...v5.8.1-beta.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* **auth:** open Claude sign-in in a resizable Clay terminal ([#710](https://github.com/chadbyte/clay/issues/710)) ([6000b1b](https://github.com/chadbyte/clay/commit/6000b1b9a13a8af71f4017a165a6ad8e91e3d86b))
+
+## [5.8.1-beta.1](https://github.com/chadbyte/clay/compare/v5.8.0...v5.8.1-beta.1) (2026-12-20)
+
+
+### Bug Fixes
+
+* **connection:** prompt for sign-in when a proxy session expires ([#709](https://github.com/chadbyte/clay/issues/709)) ([cad096f](https://github.com/chadbyte/clay/commit/cad096f289380e4169bd9396916c7ca3fd03d505)), closes [#708](https://github.com/chadbyte/clay/issues/708)
+
 # [5.8.0](https://github.com/chadbyte/clay/compare/v5.7.0...v5.8.0) (2026-12-17)
 
 
